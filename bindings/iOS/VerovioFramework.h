@@ -16,3 +16,4 @@ FOUNDATION_EXPORT const unsigned char VerovioFrameworkVersionString[];
 // In this header, you should import all the public headers of your framework
 // using statements like #import <VerovioFramework/PublicHeader.h>
 #import <VerovioFramework/all.h>
+#import <VerovioFramework/c_wrapper.h>

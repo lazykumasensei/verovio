@@ -10,6 +10,7 @@ let package = Package(
     products: [
         .library(
             name: "VerovioToolkit",
+            type: .dynamic,
             targets: ["VerovioToolkit"]
         )
     ],
